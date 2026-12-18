@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Политика конфиденциальности — Хрум</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px; margin: 0 auto; padding: 28px 18px 48px;
+      line-height: 1.6; background: #0f1722; color: #e7edf5;
+    }
+    @media (prefers-color-scheme: light) {
+      body { background: #f6f8fb; color: #16202c; }
+      .card { background: #ffffff; border-color: #dce3ee; }
+      .muted { color: #5b6878; }
+    }
+    .card {
+      background: #17212b; border: 1px solid #263445; border-radius: 16px;
+      padding: 22px 24px; margin-top: 16px;
+    }
+    h1 { font-size: 24px; margin: 0 0 6px; }
+    h2 { font-size: 17px; margin: 20px 0 8px; }
+    p { margin: 8px 0; }
+    .muted { color: #94a3b8; font-size: 14px; }
+    a { color: #6ab3f3; }
+  </style>
+</head>
+<body>
+  <h1>Политика конфиденциальности приложения «Хрум»</h1>
+  <div class="muted">Пакет: ru.hrum.app · Редакция от декабря 2026 г.</div>
+
+  <div class="card">
+    <h2>1. Хранение данных на устройстве</h2>
+    <p>Приложение «Хрум» не требует регистрации и не создаёт учётных записей на серверах разработчика. Дневник питания, замеры веса, учёт воды, свои продукты, рецепты и параметры профиля хранятся локально на вашем устройстве в базе SQLite до удаления приложения или очистки его данных.</p>
+    <p>Вы можете в любой момент выгрузить свои записи в файл JSON через раздел «Резервная копия». Экспортированный файл не зашифрован — храните его в безопасном месте.</p>
+
+    <h2>2. Доступ к камере</h2>
+    <p>Разрешение на использование камеры запрашивается только при запуске сканера штрихкодов. Распознавание выполняется локально на устройстве (Google ML Kit офлайн). Кадры с камеры не сохраняются и не отправляются на внешние серверы. При желании штрихкод можно ввести вручную в строке поиска.</p>
+
+    <h2>3. Реклама (Яндекс Mobile Ads SDK)</h2>
+    <p>В приложении используется Яндекс Mobile Ads SDK для показа нижнего баннера и добровольных видеороликов с вознаграждением. Для показа и учёта рекламы SDK обращается к серверам Яндекса и может обрабатывать IP-адрес, рекламные идентификаторы устройства, технические сведения об устройстве и взаимодействия с рекламой.</p>
+    <p>Приложение «Хрум» не передаёт в рекламные запросы содержимое вашего дневника питания, вес или рецепты. Подробные условия обработки данных Яндексом: <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener">yandex.ru/legal/confidential/</a>.</p>
+
+    <h2>4. Источники базы продуктов</h2>
+    <p>Часть офлайн-каталога упакованных товаров сформирована на основе данных Open Food Facts и его участников по лицензии ODbL 1.0 (<a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">opendatacommons.org/licenses/odbl/1-0/</a>). Пищевая ценность приведена справочно — проверяйте состав на упаковке.</p>
+
+    <h2>5. Контакты разработчика</h2>
+    <p>По вопросам работы приложения и обработки данных обращайтесь по электронной почте: <a href="mailto:hrum.app@mail.ru"><strong>hrum.app@mail.ru</strong></a></p>
+  </div>
+</body>
+</html>
